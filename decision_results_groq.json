@@ -1,0 +1,1833 @@
+[
+  {
+    "incident_id": "INC-0001",
+    "source_event_id": "1",
+    "storage_unit_id": "STO-A101",
+    "location": "Warehouse A, Floor 1, Zone A, Aisle 1",
+    "location_accuracy": "Not provided by dataset",
+    "camera_event_id": "CEV-0001",
+    "sensor_event_id": "SEV-0001",
+    "classification": null,
+    "threat_score": 40,
+    "risk_level": "Medium",
+    "explanation": "Loitering was detected, but there is not enough verified information to decide. Please verify.",
+    "recommended_action": "Create an incident record and ask the facility manager to verify the situation.",
+    "verification_required": true,
+    "validation_reasons": [],
+    "scope_review_reason": null,
+    "correlation_status": "IDs verified; shared parent timestamp assumption",
+    "correlation_warnings": [
+      "One or both stream-specific timestamps are absent; the parent timestamp is used where missing, so the <=60-second relationship is partly assumed rather than independently measured."
+    ],
+    "signals": {
+      "access_attempt": {
+        "detected": false,
+        "evidence": ""
+      },
+      "door_opened_unexpectedly": {
+        "detected": false,
+        "evidence": ""
+      },
+      "impact_or_vibration": {
+        "detected": false,
+        "evidence": ""
+      },
+      "no_authorisation": {
+        "detected": false,
+        "evidence": ""
+      },
+      "loitering_or_repeated": {
+        "detected": true,
+        "evidence": "Loitering"
+      },
+      "unattended_object": {
+        "detected": false,
+        "evidence": ""
+      },
+      "access_blocked": {
+        "detected": false,
+        "evidence": ""
+      },
+      "authorized_activity_confirmed": {
+        "detected": false,
+        "evidence": ""
+      },
+      "unknown_object_present": {
+        "detected": false,
+        "evidence": ""
+      },
+      "person_present": {
+        "detected": true,
+        "evidence": "Person"
+      },
+      "after_hours": {
+        "detected": true,
+        "evidence": "2026-11-01T22:35:00+05:30"
+      }
+    },
+    "dataset_reference_labels": {
+      "event_type": "loitering",
+      "event_category": "Surveillance",
+      "severity": "Medium",
+      "status": "Suspicious"
+    },
+    "action_status": "Pending",
+    "approval_status": "Pending",
+    "groq_function_calls": [
+      {
+        "name": "record_incident",
+        "args": {
+          "classification": "Verification Required",
+          "incident_id": "INC-0001",
+          "risk_level": "Medium",
+          "threat_score": 40
+        }
+      },
+      {
+        "name": "notify_facility_manager",
+        "args": {
+          "incident_id": "INC-0001",
+          "priority": "normal"
+        }
+      }
+    ],
+    "function_call_validation": "Passed",
+    "function_call_mismatch": false
+  },
+  {
+    "incident_id": "INC-0002",
+    "source_event_id": "2",
+    "storage_unit_id": "STO-A102",
+    "location": "Warehouse A, Floor 1, Zone A, Aisle 1",
+    "location_accuracy": "Not provided by dataset",
+    "camera_event_id": "CEV-0002",
+    "sensor_event_id": "SEV-0002",
+    "classification": "False Alarm",
+    "threat_score": 10,
+    "risk_level": "Low",
+    "explanation": "Authorized entry was detected. No access attempt, unexpected door opening or blocked access was found.",
+    "recommended_action": "Log the event for reference. No further action is needed.",
+    "verification_required": false,
+    "validation_reasons": [],
+    "scope_review_reason": null,
+    "correlation_status": "IDs verified; shared parent timestamp assumption",
+    "correlation_warnings": [
+      "One or both stream-specific timestamps are absent; the parent timestamp is used where missing, so the <=60-second relationship is partly assumed rather than independently measured."
+    ],
+    "signals": {
+      "access_attempt": {
+        "detected": false,
+        "evidence": ""
+      },
+      "door_opened_unexpectedly": {
+        "detected": false,
+        "evidence": ""
+      },
+      "impact_or_vibration": {
+        "detected": false,
+        "evidence": ""
+      },
+      "no_authorisation": {
+        "detected": false,
+        "evidence": ""
+      },
+      "loitering_or_repeated": {
+        "detected": false,
+        "evidence": ""
+      },
+      "unattended_object": {
+        "detected": false,
+        "evidence": ""
+      },
+      "access_blocked": {
+        "detected": false,
+        "evidence": ""
+      },
+      "authorized_activity_confirmed": {
+        "detected": true,
+        "evidence": "Authorized entry"
+      },
+      "unknown_object_present": {
+        "detected": false,
+        "evidence": ""
+      },
+      "person_present": {
+        "detected": true,
+        "evidence": "Person"
+      },
+      "after_hours": {
+        "detected": false,
+        "evidence": ""
+      }
+    },
+    "dataset_reference_labels": {
+      "event_type": "authorized_entry",
+      "event_category": "Access",
+      "severity": "Low",
+      "status": "Normal"
+    },
+    "action_status": "Pending",
+    "approval_status": "Pending",
+    "groq_function_calls": [
+      {
+        "name": "log_security_event",
+        "args": {
+          "incident_id": "INC-0002",
+          "summary": "Authorized entry detected at Warehouse A, Floor 1, Zone A, Aisle 1 (STO-A102). No access attempt, unexpected door opening, or blocked access found. Threat score 10, Low risk. No further action needed."
+        }
+      }
+    ],
+    "function_call_validation": "Passed",
+    "function_call_mismatch": false
+  },
+  {
+    "incident_id": "INC-0003",
+    "source_event_id": "3",
+    "storage_unit_id": "STO-A103",
+    "location": "Warehouse A, Floor 1, Zone A, Aisle 2",
+    "location_accuracy": "Not provided by dataset",
+    "camera_event_id": "CEV-0003",
+    "sensor_event_id": "SEV-0003",
+    "classification": null,
+    "threat_score": 40,
+    "risk_level": "Medium",
+    "explanation": "Loitering was detected, but there is not enough verified information to decide. Please verify.",
+    "recommended_action": "Create an incident record and ask the facility manager to verify the situation.",
+    "verification_required": true,
+    "validation_reasons": [],
+    "scope_review_reason": null,
+    "correlation_status": "IDs verified; shared parent timestamp assumption",
+    "correlation_warnings": [
+      "One or both stream-specific timestamps are absent; the parent timestamp is used where missing, so the <=60-second relationship is partly assumed rather than independently measured."
+    ],
+    "signals": {
+      "access_attempt": {
+        "detected": false,
+        "evidence": ""
+      },
+      "door_opened_unexpectedly": {
+        "detected": false,
+        "evidence": ""
+      },
+      "impact_or_vibration": {
+        "detected": false,
+        "evidence": ""
+      },
+      "no_authorisation": {
+        "detected": false,
+        "evidence": ""
+      },
+      "loitering_or_repeated": {
+        "detected": true,
+        "evidence": "Loitering"
+      },
+      "unattended_object": {
+        "detected": false,
+        "evidence": ""
+      },
+      "access_blocked": {
+        "detected": false,
+        "evidence": ""
+      },
+      "authorized_activity_confirmed": {
+        "detected": false,
+        "evidence": ""
+      },
+      "unknown_object_present": {
+        "detected": false,
+        "evidence": ""
+      },
+      "person_present": {
+        "detected": true,
+        "evidence": "Person"
+      },
+      "after_hours": {
+        "detected": true,
+        "evidence": "2026-11-03T22:45:00+05:30"
+      }
+    },
+    "dataset_reference_labels": {
+      "event_type": "loitering",
+      "event_category": "Surveillance",
+      "severity": "Medium",
+      "status": "Suspicious"
+    },
+    "action_status": "Pending",
+    "approval_status": "Pending",
+    "groq_function_calls": [
+      {
+        "name": "record_incident",
+        "args": {
+          "classification": "Verification Required",
+          "incident_id": "INC-0003",
+          "risk_level": "Medium",
+          "threat_score": 40
+        }
+      },
+      {
+        "name": "notify_facility_manager",
+        "args": {
+          "incident_id": "INC-0003",
+          "priority": "normal"
+        }
+      }
+    ],
+    "function_call_validation": "Passed",
+    "function_call_mismatch": false
+  },
+  {
+    "incident_id": "INC-0004",
+    "source_event_id": "4",
+    "storage_unit_id": "STO-A104",
+    "location": "Warehouse A, Floor 1, Zone A, Aisle 2",
+    "location_accuracy": "Not provided by dataset",
+    "camera_event_id": "CEV-0004",
+    "sensor_event_id": "SEV-0004",
+    "classification": "False Alarm",
+    "threat_score": 10,
+    "risk_level": "Low",
+    "explanation": "Cleaning was detected. No access attempt, unexpected door opening or blocked access was found.",
+    "recommended_action": "Log the event for reference. No further action is needed.",
+    "verification_required": false,
+    "validation_reasons": [],
+    "signal_validation_notes": [
+      "Authorised routine activity confirmed from matching camera/sensor activity labels and the sensor's Expected status."
+    ],
+    "scope_review_reason": null,
+    "correlation_status": "IDs verified; shared parent timestamp assumption",
+    "correlation_warnings": [
+      "One or both stream-specific timestamps are absent; the parent timestamp is used where missing, so the <=60-second relationship is partly assumed rather than independently measured."
+    ],
+    "signals": {
+      "access_attempt": {
+        "detected": false,
+        "evidence": ""
+      },
+      "door_opened_unexpectedly": {
+        "detected": false,
+        "evidence": ""
+      },
+      "impact_or_vibration": {
+        "detected": false,
+        "evidence": ""
+      },
+      "no_authorisation": {
+        "detected": false,
+        "evidence": ""
+      },
+      "loitering_or_repeated": {
+        "detected": false,
+        "evidence": ""
+      },
+      "unattended_object": {
+        "detected": false,
+        "evidence": ""
+      },
+      "access_blocked": {
+        "detected": false,
+        "evidence": ""
+      },
+      "authorized_activity_confirmed": {
+        "detected": true,
+        "evidence": "Expected"
+      },
+      "unknown_object_present": {
+        "detected": false,
+        "evidence": ""
+      },
+      "person_present": {
+        "detected": true,
+        "evidence": "Person"
+      },
+      "after_hours": {
+        "detected": true,
+        "evidence": "2026-11-04T17:41:00+05:30"
+      }
+    },
+    "dataset_reference_labels": {
+      "event_type": "scheduled_cleaning",
+      "event_category": "Maintenance",
+      "severity": "Low",
+      "status": "Normal"
+    },
+    "action_status": "Pending",
+    "approval_status": "Pending",
+    "groq_function_calls": [
+      {
+        "name": "log_security_event",
+        "args": {
+          "incident_id": "INC-0004",
+          "summary": "False Alarm: Cleaning was detected. No access attempt, unexpected door opening or blocked access was found."
+        }
+      }
+    ],
+    "function_call_validation": "Passed",
+    "function_call_mismatch": false
+  },
+  {
+    "incident_id": "INC-0005",
+    "source_event_id": "5",
+    "storage_unit_id": "STO-A105",
+    "location": "Warehouse A, Floor 1, Zone A, Aisle 3",
+    "location_accuracy": "Not provided by dataset",
+    "camera_event_id": "CEV-0005",
+    "sensor_event_id": "SEV-0005",
+    "classification": null,
+    "threat_score": 10,
+    "risk_level": "Low",
+    "explanation": "Person fall was detected, but there is not enough verified information to decide. Please verify.",
+    "recommended_action": "Create an incident record and ask the facility manager to verify the situation.",
+    "verification_required": true,
+    "validation_reasons": [],
+    "scope_review_reason": "Possible safety/distress or falling-stock event; the three security classifications do not cover it.",
+    "correlation_status": "IDs verified; shared parent timestamp assumption",
+    "correlation_warnings": [
+      "One or both stream-specific timestamps are absent; the parent timestamp is used where missing, so the <=60-second relationship is partly assumed rather than independently measured."
+    ],
+    "signals": {
+      "access_attempt": {
+        "detected": false,
+        "evidence": ""
+      },
+      "door_opened_unexpectedly": {
+        "detected": false,
+        "evidence": ""
+      },
+      "impact_or_vibration": {
+        "detected": false,
+        "evidence": ""
+      },
+      "no_authorisation": {
+        "detected": false,
+        "evidence": ""
+      },
+      "loitering_or_repeated": {
+        "detected": false,
+        "evidence": ""
+      },
+      "unattended_object": {
+        "detected": false,
+        "evidence": ""
+      },
+      "access_blocked": {
+        "detected": false,
+        "evidence": ""
+      },
+      "authorized_activity_confirmed": {
+        "detected": false,
+        "evidence": ""
+      },
+      "unknown_object_present": {
+        "detected": false,
+        "evidence": ""
+      },
+      "person_present": {
+        "detected": true,
+        "evidence": "Person"
+      },
+      "after_hours": {
+        "detected": false,
+        "evidence": ""
+      }
+    },
+    "dataset_reference_labels": {
+      "event_type": "person_fall",
+      "event_category": "Safety",
+      "severity": "High",
+      "status": "Abnormal"
+    },
+    "action_status": "Pending",
+    "approval_status": "Pending",
+    "groq_function_calls": [
+      {
+        "name": "record_incident",
+        "args": {
+          "classification": "Verification Required",
+          "incident_id": "INC-0005",
+          "risk_level": "Low",
+          "threat_score": 10
+        }
+      },
+      {
+        "name": "notify_facility_manager",
+        "args": {
+          "incident_id": "INC-0005",
+          "priority": "normal"
+        }
+      }
+    ],
+    "function_call_validation": "Passed",
+    "function_call_mismatch": false
+  },
+  {
+    "incident_id": "INC-0006",
+    "source_event_id": "6",
+    "storage_unit_id": "STO-A106",
+    "location": "Warehouse A, Floor 1, Zone A, Aisle 3",
+    "location_accuracy": "Not provided by dataset",
+    "camera_event_id": "CEV-0006",
+    "sensor_event_id": "SEV-0006",
+    "classification": null,
+    "threat_score": 50,
+    "risk_level": "Medium",
+    "explanation": "Forced access attempt was detected, but there is not enough verified information to decide. Please verify.",
+    "recommended_action": "Create an incident record and ask the facility manager to verify the situation.",
+    "verification_required": true,
+    "validation_reasons": [],
+    "signal_validation_notes": [],
+    "scope_review_reason": null,
+    "correlation_status": "IDs verified; shared parent timestamp assumption",
+    "correlation_warnings": [
+      "One or both stream-specific timestamps are absent; the parent timestamp is used where missing, so the <=60-second relationship is partly assumed rather than independently measured."
+    ],
+    "signals": {
+      "access_attempt": {
+        "detected": true,
+        "evidence": "A person pushes repeatedly against the unit door."
+      },
+      "door_opened_unexpectedly": {
+        "detected": false,
+        "evidence": ""
+      },
+      "impact_or_vibration": {
+        "detected": false,
+        "evidence": ""
+      },
+      "no_authorisation": {
+        "detected": false,
+        "evidence": ""
+      },
+      "loitering_or_repeated": {
+        "detected": false,
+        "evidence": ""
+      },
+      "unattended_object": {
+        "detected": false,
+        "evidence": ""
+      },
+      "access_blocked": {
+        "detected": false,
+        "evidence": ""
+      },
+      "authorized_activity_confirmed": {
+        "detected": false,
+        "evidence": ""
+      },
+      "unknown_object_present": {
+        "detected": false,
+        "evidence": ""
+      },
+      "person_present": {
+        "detected": true,
+        "evidence": "Person"
+      },
+      "after_hours": {
+        "detected": true,
+        "evidence": "2026-11-06T02:34:00+05:30"
+      }
+    },
+    "dataset_reference_labels": {
+      "event_type": "forced_access_attempt",
+      "event_category": "Security",
+      "severity": "High",
+      "status": "Abnormal"
+    },
+    "action_status": "Pending",
+    "approval_status": "Pending",
+    "groq_function_calls": [
+      {
+        "name": "record_incident",
+        "args": {
+          "classification": "Verification Required",
+          "incident_id": "INC-0006",
+          "risk_level": "Medium",
+          "threat_score": 50
+        }
+      },
+      {
+        "name": "notify_facility_manager",
+        "args": {
+          "incident_id": "INC-0006",
+          "priority": "normal"
+        }
+      }
+    ],
+    "function_call_validation": "Passed",
+    "function_call_mismatch": false
+  },
+  {
+    "incident_id": "INC-0007",
+    "source_event_id": "7",
+    "storage_unit_id": "STO-A107",
+    "location": "Warehouse A, Floor 1, Zone A, Aisle 4",
+    "location_accuracy": "Not provided by dataset",
+    "camera_event_id": "CEV-0007",
+    "sensor_event_id": "SEV-0007",
+    "classification": null,
+    "threat_score": 40,
+    "risk_level": "Medium",
+    "explanation": "Repeated approach was detected, but there is not enough verified information to decide. Please verify.",
+    "recommended_action": "Create an incident record and ask the facility manager to verify the situation.",
+    "verification_required": true,
+    "validation_reasons": [],
+    "scope_review_reason": null,
+    "correlation_status": "IDs verified; shared parent timestamp assumption",
+    "correlation_warnings": [
+      "One or both stream-specific timestamps are absent; the parent timestamp is used where missing, so the <=60-second relationship is partly assumed rather than independently measured."
+    ],
+    "signals": {
+      "access_attempt": {
+        "detected": false,
+        "evidence": ""
+      },
+      "door_opened_unexpectedly": {
+        "detected": false,
+        "evidence": ""
+      },
+      "impact_or_vibration": {
+        "detected": false,
+        "evidence": ""
+      },
+      "no_authorisation": {
+        "detected": false,
+        "evidence": ""
+      },
+      "loitering_or_repeated": {
+        "detected": true,
+        "evidence": "A person returns to the unit three times at unit STO-A107 (Zone A, Aisle 4)."
+      },
+      "unattended_object": {
+        "detected": false,
+        "evidence": ""
+      },
+      "access_blocked": {
+        "detected": false,
+        "evidence": ""
+      },
+      "authorized_activity_confirmed": {
+        "detected": false,
+        "evidence": ""
+      },
+      "unknown_object_present": {
+        "detected": false,
+        "evidence": ""
+      },
+      "person_present": {
+        "detected": true,
+        "evidence": "Person"
+      },
+      "after_hours": {
+        "detected": true,
+        "evidence": "2026-11-07T19:26:00+05:30"
+      }
+    },
+    "dataset_reference_labels": {
+      "event_type": "repeated_approach",
+      "event_category": "Surveillance",
+      "severity": "Medium",
+      "status": "Suspicious"
+    },
+    "action_status": "Pending",
+    "approval_status": "Pending",
+    "groq_function_calls": [
+      {
+        "name": "record_incident",
+        "args": {
+          "classification": "Verification Required",
+          "incident_id": "INC-0007",
+          "risk_level": "Medium",
+          "threat_score": 40
+        }
+      },
+      {
+        "name": "notify_facility_manager",
+        "args": {
+          "incident_id": "INC-0007",
+          "priority": "normal"
+        }
+      }
+    ],
+    "function_call_validation": "Passed",
+    "function_call_mismatch": false
+  },
+  {
+    "incident_id": "INC-0008",
+    "source_event_id": "8",
+    "storage_unit_id": "STO-A108",
+    "location": "Warehouse A, Floor 1, Zone A, Aisle 4",
+    "location_accuracy": "Not provided by dataset",
+    "camera_event_id": "CEV-0008",
+    "sensor_event_id": "SEV-0008",
+    "classification": null,
+    "threat_score": 10,
+    "risk_level": "Low",
+    "explanation": "Unexplained movement was detected, but there is not enough verified information to decide. Please verify.",
+    "recommended_action": "Create an incident record and ask the facility manager to verify the situation.",
+    "verification_required": true,
+    "validation_reasons": [],
+    "signal_validation_notes": [
+      "The source contains ambiguous movement or lock-inspection activity without direct evidence of a breach; manual verification is required."
+    ],
+    "scope_review_reason": null,
+    "correlation_status": "IDs verified; shared parent timestamp assumption",
+    "correlation_warnings": [
+      "One or both stream-specific timestamps are absent; the parent timestamp is used where missing, so the <=60-second relationship is partly assumed rather than independently measured."
+    ],
+    "signals": {
+      "access_attempt": {
+        "detected": false,
+        "evidence": ""
+      },
+      "door_opened_unexpectedly": {
+        "detected": false,
+        "evidence": ""
+      },
+      "impact_or_vibration": {
+        "detected": false,
+        "evidence": ""
+      },
+      "no_authorisation": {
+        "detected": false,
+        "evidence": ""
+      },
+      "loitering_or_repeated": {
+        "detected": false,
+        "evidence": ""
+      },
+      "unattended_object": {
+        "detected": false,
+        "evidence": ""
+      },
+      "access_blocked": {
+        "detected": false,
+        "evidence": ""
+      },
+      "authorized_activity_confirmed": {
+        "detected": false,
+        "evidence": ""
+      },
+      "unknown_object_present": {
+        "detected": false,
+        "evidence": ""
+      },
+      "person_present": {
+        "detected": false,
+        "evidence": ""
+      },
+      "after_hours": {
+        "detected": true,
+        "evidence": "2026-11-08T03:14:00+05:30"
+      }
+    },
+    "dataset_reference_labels": {
+      "event_type": "unexplained_movement",
+      "event_category": "Surveillance",
+      "severity": "Low",
+      "status": "Suspicious"
+    },
+    "action_status": "Pending",
+    "approval_status": "Pending",
+    "groq_function_calls": [
+      {
+        "name": "record_incident",
+        "args": {
+          "classification": "Verification Required",
+          "incident_id": "INC-0008",
+          "risk_level": "Low",
+          "threat_score": 10
+        }
+      },
+      {
+        "name": "notify_facility_manager",
+        "args": {
+          "incident_id": "INC-0008",
+          "priority": "normal"
+        }
+      }
+    ],
+    "function_call_validation": "Passed",
+    "function_call_mismatch": false
+  },
+  {
+    "incident_id": "INC-0009",
+    "source_event_id": "9",
+    "storage_unit_id": "STO-A109",
+    "location": "Warehouse A, Floor 1, Zone A, Aisle 5",
+    "location_accuracy": "Not provided by dataset",
+    "camera_event_id": "CEV-0009",
+    "sensor_event_id": "SEV-0009",
+    "classification": "False Alarm",
+    "threat_score": 10,
+    "risk_level": "Low",
+    "explanation": "Stock handling was detected. No access attempt, unexpected door opening or blocked access was found.",
+    "recommended_action": "Log the event for reference. No further action is needed.",
+    "verification_required": false,
+    "validation_reasons": [],
+    "signal_validation_notes": [
+      "Authorised routine activity confirmed from matching camera/sensor activity labels and the sensor's Expected status."
+    ],
+    "scope_review_reason": null,
+    "correlation_status": "IDs verified; shared parent timestamp assumption",
+    "correlation_warnings": [
+      "One or both stream-specific timestamps are absent; the parent timestamp is used where missing, so the <=60-second relationship is partly assumed rather than independently measured."
+    ],
+    "signals": {
+      "access_attempt": {
+        "detected": false,
+        "evidence": ""
+      },
+      "door_opened_unexpectedly": {
+        "detected": false,
+        "evidence": ""
+      },
+      "impact_or_vibration": {
+        "detected": false,
+        "evidence": ""
+      },
+      "no_authorisation": {
+        "detected": false,
+        "evidence": ""
+      },
+      "loitering_or_repeated": {
+        "detected": false,
+        "evidence": ""
+      },
+      "unattended_object": {
+        "detected": false,
+        "evidence": ""
+      },
+      "access_blocked": {
+        "detected": false,
+        "evidence": ""
+      },
+      "authorized_activity_confirmed": {
+        "detected": true,
+        "evidence": "Expected"
+      },
+      "unknown_object_present": {
+        "detected": false,
+        "evidence": ""
+      },
+      "person_present": {
+        "detected": true,
+        "evidence": "Person"
+      },
+      "after_hours": {
+        "detected": false,
+        "evidence": ""
+      }
+    },
+    "dataset_reference_labels": {
+      "event_type": "inventory_handling",
+      "event_category": "Operations",
+      "severity": "Low",
+      "status": "Normal"
+    },
+    "action_status": "Pending",
+    "approval_status": "Pending",
+    "groq_function_calls": [
+      {
+        "name": "log_security_event",
+        "args": {
+          "incident_id": "INC-0009",
+          "summary": "False Alarm: Stock handling detected at Warehouse A, Floor 1, Zone A, Aisle 5 (STO-A109). No access attempt, unexpected door opening, or blocked access found. Authorised routine activity confirmed. Threat score 10, risk Low."
+        }
+      }
+    ],
+    "function_call_validation": "Passed",
+    "function_call_mismatch": false
+  },
+  {
+    "incident_id": "INC-0010",
+    "source_event_id": "10",
+    "storage_unit_id": "STO-A110",
+    "location": "Warehouse A, Floor 1, Zone A, Aisle 5",
+    "location_accuracy": "Not provided by dataset",
+    "camera_event_id": "CEV-0010",
+    "sensor_event_id": "SEV-0010",
+    "classification": "False Alarm",
+    "threat_score": 20,
+    "risk_level": "Low",
+    "explanation": "After-hours entry was detected. No access attempt, unexpected door opening or blocked access was found.",
+    "recommended_action": "Log the event for reference. No further action is needed.",
+    "verification_required": false,
+    "validation_reasons": [],
+    "scope_review_reason": null,
+    "correlation_status": "IDs verified; shared parent timestamp assumption",
+    "correlation_warnings": [
+      "One or both stream-specific timestamps are absent; the parent timestamp is used where missing, so the <=60-second relationship is partly assumed rather than independently measured."
+    ],
+    "signals": {
+      "access_attempt": {
+        "detected": false,
+        "evidence": ""
+      },
+      "door_opened_unexpectedly": {
+        "detected": false,
+        "evidence": ""
+      },
+      "impact_or_vibration": {
+        "detected": false,
+        "evidence": ""
+      },
+      "no_authorisation": {
+        "detected": false,
+        "evidence": ""
+      },
+      "loitering_or_repeated": {
+        "detected": false,
+        "evidence": ""
+      },
+      "unattended_object": {
+        "detected": false,
+        "evidence": ""
+      },
+      "access_blocked": {
+        "detected": false,
+        "evidence": ""
+      },
+      "authorized_activity_confirmed": {
+        "detected": false,
+        "evidence": ""
+      },
+      "unknown_object_present": {
+        "detected": false,
+        "evidence": ""
+      },
+      "person_present": {
+        "detected": true,
+        "evidence": "Person"
+      },
+      "after_hours": {
+        "detected": true,
+        "evidence": "2026-11-10T01:37:00+05:30"
+      }
+    },
+    "dataset_reference_labels": {
+      "event_type": "after_hours_entry",
+      "event_category": "Access",
+      "severity": "High",
+      "status": "Abnormal"
+    },
+    "action_status": "Pending",
+    "approval_status": "Pending",
+    "groq_function_calls": [
+      {
+        "name": "log_security_event",
+        "args": {
+          "incident_id": "INC-0010",
+          "summary": "After-hours entry detected at Warehouse A, Floor 1, Zone A, Aisle 5 (STO-A110). No access attempt, unexpected door opening, or blocked access found. Classified as False Alarm (threat score 20, Low risk). Logged for reference; no further action needed."
+        }
+      }
+    ],
+    "function_call_validation": "Passed",
+    "function_call_mismatch": false
+  },
+  {
+    "incident_id": "INC-0011",
+    "source_event_id": "11",
+    "storage_unit_id": "STO-A111",
+    "location": "Warehouse A, Floor 1, Zone B, Aisle 1",
+    "location_accuracy": "Not provided by dataset",
+    "camera_event_id": "CEV-0011",
+    "sensor_event_id": "SEV-0011",
+    "classification": null,
+    "threat_score": 20,
+    "risk_level": "Low",
+    "explanation": "Lock inspection was detected, but there is not enough verified information to decide. Please verify.",
+    "recommended_action": "Create an incident record and ask the facility manager to verify the situation.",
+    "verification_required": true,
+    "validation_reasons": [],
+    "signal_validation_notes": [
+      "The source contains ambiguous movement or lock-inspection activity without direct evidence of a breach; manual verification is required."
+    ],
+    "scope_review_reason": null,
+    "correlation_status": "IDs verified; shared parent timestamp assumption",
+    "correlation_warnings": [
+      "One or both stream-specific timestamps are absent; the parent timestamp is used where missing, so the <=60-second relationship is partly assumed rather than independently measured."
+    ],
+    "signals": {
+      "access_attempt": {
+        "detected": false,
+        "evidence": ""
+      },
+      "door_opened_unexpectedly": {
+        "detected": false,
+        "evidence": ""
+      },
+      "impact_or_vibration": {
+        "detected": false,
+        "evidence": ""
+      },
+      "no_authorisation": {
+        "detected": false,
+        "evidence": ""
+      },
+      "loitering_or_repeated": {
+        "detected": false,
+        "evidence": ""
+      },
+      "unattended_object": {
+        "detected": false,
+        "evidence": ""
+      },
+      "access_blocked": {
+        "detected": false,
+        "evidence": ""
+      },
+      "authorized_activity_confirmed": {
+        "detected": false,
+        "evidence": ""
+      },
+      "unknown_object_present": {
+        "detected": false,
+        "evidence": ""
+      },
+      "person_present": {
+        "detected": true,
+        "evidence": "Person"
+      },
+      "after_hours": {
+        "detected": true,
+        "evidence": "2026-11-11T04:17:00+05:30"
+      }
+    },
+    "dataset_reference_labels": {
+      "event_type": "lock_inspection",
+      "event_category": "Security",
+      "severity": "Medium",
+      "status": "Suspicious"
+    },
+    "action_status": "Pending",
+    "approval_status": "Pending",
+    "groq_function_calls": [
+      {
+        "name": "record_incident",
+        "args": {
+          "classification": "Verification Required",
+          "incident_id": "INC-0011",
+          "risk_level": "Low",
+          "threat_score": 20
+        }
+      },
+      {
+        "name": "notify_facility_manager",
+        "args": {
+          "incident_id": "INC-0011",
+          "priority": "normal"
+        }
+      }
+    ],
+    "function_call_validation": "Passed",
+    "function_call_mismatch": false
+  },
+  {
+    "incident_id": "INC-0012",
+    "source_event_id": "12",
+    "storage_unit_id": "STO-A112",
+    "location": "Warehouse A, Floor 1, Zone B, Aisle 1",
+    "location_accuracy": "Not provided by dataset",
+    "camera_event_id": "CEV-0012",
+    "sensor_event_id": "SEV-0012",
+    "classification": null,
+    "threat_score": 25,
+    "risk_level": "Low",
+    "explanation": "Falling stock was detected, but there is not enough verified information to decide. Please verify.",
+    "recommended_action": "Create an incident record and ask the facility manager to verify the situation.",
+    "verification_required": true,
+    "validation_reasons": [],
+    "signal_validation_notes": [],
+    "scope_review_reason": "Possible safety/distress or falling-stock event; the three security classifications do not cover it.",
+    "correlation_status": "IDs verified; shared parent timestamp assumption",
+    "correlation_warnings": [
+      "One or both stream-specific timestamps are absent; the parent timestamp is used where missing, so the <=60-second relationship is partly assumed rather than independently measured."
+    ],
+    "signals": {
+      "access_attempt": {
+        "detected": false,
+        "evidence": ""
+      },
+      "door_opened_unexpectedly": {
+        "detected": false,
+        "evidence": ""
+      },
+      "impact_or_vibration": {
+        "detected": true,
+        "evidence": "A box tips off a shelf and lands on the floor."
+      },
+      "no_authorisation": {
+        "detected": false,
+        "evidence": ""
+      },
+      "loitering_or_repeated": {
+        "detected": false,
+        "evidence": ""
+      },
+      "unattended_object": {
+        "detected": false,
+        "evidence": ""
+      },
+      "access_blocked": {
+        "detected": false,
+        "evidence": ""
+      },
+      "authorized_activity_confirmed": {
+        "detected": false,
+        "evidence": ""
+      },
+      "unknown_object_present": {
+        "detected": false,
+        "evidence": ""
+      },
+      "person_present": {
+        "detected": false,
+        "evidence": ""
+      },
+      "after_hours": {
+        "detected": false,
+        "evidence": ""
+      }
+    },
+    "dataset_reference_labels": {
+      "event_type": "object_fall",
+      "event_category": "Operations",
+      "severity": "Medium",
+      "status": "Abnormal"
+    },
+    "action_status": "Pending",
+    "approval_status": "Pending",
+    "groq_function_calls": [
+      {
+        "name": "record_incident",
+        "args": {
+          "classification": "Verification Required",
+          "incident_id": "INC-0012",
+          "risk_level": "Low",
+          "threat_score": 25
+        }
+      },
+      {
+        "name": "notify_facility_manager",
+        "args": {
+          "incident_id": "INC-0012",
+          "priority": "normal"
+        }
+      }
+    ],
+    "function_call_validation": "Passed",
+    "function_call_mismatch": false
+  },
+  {
+    "incident_id": "INC-0013",
+    "source_event_id": "13",
+    "storage_unit_id": "STO-A113",
+    "location": "Warehouse A, Floor 1, Zone B, Aisle 2",
+    "location_accuracy": "Not provided by dataset",
+    "camera_event_id": "CEV-0013",
+    "sensor_event_id": "SEV-0013",
+    "classification": "False Alarm",
+    "threat_score": 10,
+    "risk_level": "Low",
+    "explanation": "Stock handling was detected. No access attempt, unexpected door opening or blocked access was found.",
+    "recommended_action": "Log the event for reference. No further action is needed.",
+    "verification_required": false,
+    "validation_reasons": [],
+    "signal_validation_notes": [
+      "Authorised routine activity confirmed from matching camera/sensor activity labels and the sensor's Expected status."
+    ],
+    "scope_review_reason": null,
+    "correlation_status": "IDs verified; shared parent timestamp assumption",
+    "correlation_warnings": [
+      "One or both stream-specific timestamps are absent; the parent timestamp is used where missing, so the <=60-second relationship is partly assumed rather than independently measured."
+    ],
+    "signals": {
+      "access_attempt": {
+        "detected": false,
+        "evidence": ""
+      },
+      "door_opened_unexpectedly": {
+        "detected": false,
+        "evidence": ""
+      },
+      "impact_or_vibration": {
+        "detected": false,
+        "evidence": ""
+      },
+      "no_authorisation": {
+        "detected": false,
+        "evidence": ""
+      },
+      "loitering_or_repeated": {
+        "detected": false,
+        "evidence": ""
+      },
+      "unattended_object": {
+        "detected": false,
+        "evidence": ""
+      },
+      "access_blocked": {
+        "detected": false,
+        "evidence": ""
+      },
+      "authorized_activity_confirmed": {
+        "detected": true,
+        "evidence": "Expected"
+      },
+      "unknown_object_present": {
+        "detected": false,
+        "evidence": ""
+      },
+      "person_present": {
+        "detected": true,
+        "evidence": "Person"
+      },
+      "after_hours": {
+        "detected": false,
+        "evidence": ""
+      }
+    },
+    "dataset_reference_labels": {
+      "event_type": "inventory_handling",
+      "event_category": "Operations",
+      "severity": "Low",
+      "status": "Normal"
+    },
+    "action_status": "Pending",
+    "approval_status": "Pending",
+    "groq_function_calls": [
+      {
+        "name": "log_security_event",
+        "args": {
+          "incident_id": "INC-0013",
+          "summary": "False Alarm: Stock handling detected at Warehouse A, Floor 1, Zone B, Aisle 2 (STO-A113). No access attempt, unexpected door opening, or blocked access found. Authorised routine activity confirmed."
+        }
+      }
+    ],
+    "function_call_validation": "Passed",
+    "function_call_mismatch": false
+  },
+  {
+    "incident_id": "INC-0014",
+    "source_event_id": "14",
+    "storage_unit_id": "STO-A114",
+    "location": "Warehouse A, Floor 1, Zone B, Aisle 2",
+    "location_accuracy": "Not provided by dataset",
+    "camera_event_id": "CEV-0014",
+    "sensor_event_id": "SEV-0014",
+    "classification": null,
+    "threat_score": 45,
+    "risk_level": "Medium",
+    "explanation": "Unauthorized removal was detected, but there is not enough verified information to decide. Please verify.",
+    "recommended_action": "Create an incident record and ask the facility manager to verify the situation.",
+    "verification_required": true,
+    "validation_reasons": [],
+    "scope_review_reason": null,
+    "correlation_status": "IDs verified; shared parent timestamp assumption",
+    "correlation_warnings": [
+      "One or both stream-specific timestamps are absent; the parent timestamp is used where missing, so the <=60-second relationship is partly assumed rather than independently measured."
+    ],
+    "signals": {
+      "access_attempt": {
+        "detected": false,
+        "evidence": ""
+      },
+      "door_opened_unexpectedly": {
+        "detected": false,
+        "evidence": ""
+      },
+      "impact_or_vibration": {
+        "detected": false,
+        "evidence": ""
+      },
+      "no_authorisation": {
+        "detected": true,
+        "evidence": "Unauthorized removal"
+      },
+      "loitering_or_repeated": {
+        "detected": false,
+        "evidence": ""
+      },
+      "unattended_object": {
+        "detected": false,
+        "evidence": ""
+      },
+      "access_blocked": {
+        "detected": false,
+        "evidence": ""
+      },
+      "authorized_activity_confirmed": {
+        "detected": false,
+        "evidence": ""
+      },
+      "unknown_object_present": {
+        "detected": false,
+        "evidence": ""
+      },
+      "person_present": {
+        "detected": true,
+        "evidence": "Person"
+      },
+      "after_hours": {
+        "detected": true,
+        "evidence": "2026-11-14T23:00:00+05:30"
+      }
+    },
+    "dataset_reference_labels": {
+      "event_type": "unauthorized_removal",
+      "event_category": "Security",
+      "severity": "High",
+      "status": "Abnormal"
+    },
+    "action_status": "Pending",
+    "approval_status": "Pending",
+    "groq_function_calls": [
+      {
+        "name": "record_incident",
+        "args": {
+          "classification": "Verification Required",
+          "incident_id": "INC-0014",
+          "risk_level": "Medium",
+          "threat_score": 45
+        }
+      },
+      {
+        "name": "notify_facility_manager",
+        "args": {
+          "incident_id": "INC-0014",
+          "priority": "normal"
+        }
+      }
+    ],
+    "function_call_validation": "Passed",
+    "function_call_mismatch": false
+  },
+  {
+    "incident_id": "INC-0015",
+    "source_event_id": "15",
+    "storage_unit_id": "STO-A115",
+    "location": "Warehouse A, Floor 1, Zone B, Aisle 3",
+    "location_accuracy": "Not provided by dataset",
+    "camera_event_id": "CEV-0015",
+    "sensor_event_id": "SEV-0015",
+    "classification": "False Alarm",
+    "threat_score": 10,
+    "risk_level": "Low",
+    "explanation": "Routine inspection was detected. No access attempt, unexpected door opening or blocked access was found.",
+    "recommended_action": "Log the event for reference. No further action is needed.",
+    "verification_required": false,
+    "validation_reasons": [],
+    "signal_validation_notes": [
+      "Authorised routine activity confirmed from matching camera/sensor activity labels and the sensor's Expected status."
+    ],
+    "scope_review_reason": null,
+    "correlation_status": "IDs verified; shared parent timestamp assumption",
+    "correlation_warnings": [
+      "One or both stream-specific timestamps are absent; the parent timestamp is used where missing, so the <=60-second relationship is partly assumed rather than independently measured."
+    ],
+    "signals": {
+      "access_attempt": {
+        "detected": false,
+        "evidence": ""
+      },
+      "door_opened_unexpectedly": {
+        "detected": false,
+        "evidence": ""
+      },
+      "impact_or_vibration": {
+        "detected": false,
+        "evidence": ""
+      },
+      "no_authorisation": {
+        "detected": false,
+        "evidence": ""
+      },
+      "loitering_or_repeated": {
+        "detected": false,
+        "evidence": ""
+      },
+      "unattended_object": {
+        "detected": false,
+        "evidence": ""
+      },
+      "access_blocked": {
+        "detected": false,
+        "evidence": ""
+      },
+      "authorized_activity_confirmed": {
+        "detected": true,
+        "evidence": "Expected"
+      },
+      "unknown_object_present": {
+        "detected": false,
+        "evidence": ""
+      },
+      "person_present": {
+        "detected": true,
+        "evidence": "Person"
+      },
+      "after_hours": {
+        "detected": false,
+        "evidence": ""
+      }
+    },
+    "dataset_reference_labels": {
+      "event_type": "routine_inspection",
+      "event_category": "Operations",
+      "severity": "Low",
+      "status": "Normal"
+    },
+    "action_status": "Pending",
+    "approval_status": "Pending",
+    "groq_function_calls": [
+      {
+        "name": "log_security_event",
+        "args": {
+          "incident_id": "INC-0015",
+          "summary": "Routine inspection was detected. No access attempt, unexpected door opening or blocked access was found."
+        }
+      }
+    ],
+    "function_call_validation": "Passed",
+    "function_call_mismatch": false
+  },
+  {
+    "incident_id": "INC-0016",
+    "source_event_id": "16",
+    "storage_unit_id": "STO-A116",
+    "location": "Warehouse A, Floor 1, Zone B, Aisle 3",
+    "location_accuracy": "Not provided by dataset",
+    "camera_event_id": "CEV-0016",
+    "sensor_event_id": "SEV-0016",
+    "classification": "False Alarm",
+    "threat_score": 20,
+    "risk_level": "Low",
+    "explanation": "Concealed identity was detected. No access attempt, unexpected door opening or blocked access was found.",
+    "recommended_action": "Log the event for reference. No further action is needed.",
+    "verification_required": false,
+    "validation_reasons": [],
+    "scope_review_reason": null,
+    "correlation_status": "IDs verified; shared parent timestamp assumption",
+    "correlation_warnings": [
+      "One or both stream-specific timestamps are absent; the parent timestamp is used where missing, so the <=60-second relationship is partly assumed rather than independently measured."
+    ],
+    "signals": {
+      "access_attempt": {
+        "detected": false,
+        "evidence": ""
+      },
+      "door_opened_unexpectedly": {
+        "detected": false,
+        "evidence": ""
+      },
+      "impact_or_vibration": {
+        "detected": false,
+        "evidence": ""
+      },
+      "no_authorisation": {
+        "detected": false,
+        "evidence": ""
+      },
+      "loitering_or_repeated": {
+        "detected": false,
+        "evidence": ""
+      },
+      "unattended_object": {
+        "detected": false,
+        "evidence": ""
+      },
+      "access_blocked": {
+        "detected": false,
+        "evidence": ""
+      },
+      "authorized_activity_confirmed": {
+        "detected": false,
+        "evidence": ""
+      },
+      "unknown_object_present": {
+        "detected": false,
+        "evidence": ""
+      },
+      "person_present": {
+        "detected": true,
+        "evidence": "Person"
+      },
+      "after_hours": {
+        "detected": true,
+        "evidence": "2026-11-16T21:51:00+05:30"
+      }
+    },
+    "dataset_reference_labels": {
+      "event_type": "concealed_face",
+      "event_category": "Security",
+      "severity": "Medium",
+      "status": "Suspicious"
+    },
+    "action_status": "Pending",
+    "approval_status": "Pending",
+    "groq_function_calls": [
+      {
+        "name": "log_security_event",
+        "args": {
+          "incident_id": "INC-0016",
+          "summary": "Concealed identity was detected. No access attempt, unexpected door opening or blocked access was found."
+        }
+      }
+    ],
+    "function_call_validation": "Passed",
+    "function_call_mismatch": false
+  },
+  {
+    "incident_id": "INC-0017",
+    "source_event_id": "17",
+    "storage_unit_id": "STO-A117",
+    "location": "Warehouse A, Floor 1, Zone B, Aisle 4",
+    "location_accuracy": "Not provided by dataset",
+    "camera_event_id": "CEV-0017",
+    "sensor_event_id": "SEV-0017",
+    "classification": "False Alarm",
+    "threat_score": 20,
+    "risk_level": "Low",
+    "explanation": "After-hours entry was detected. No access attempt, unexpected door opening or blocked access was found.",
+    "recommended_action": "Log the event for reference. No further action is needed.",
+    "verification_required": false,
+    "validation_reasons": [],
+    "scope_review_reason": null,
+    "correlation_status": "IDs verified; shared parent timestamp assumption",
+    "correlation_warnings": [
+      "One or both stream-specific timestamps are absent; the parent timestamp is used where missing, so the <=60-second relationship is partly assumed rather than independently measured."
+    ],
+    "signals": {
+      "access_attempt": {
+        "detected": false,
+        "evidence": ""
+      },
+      "door_opened_unexpectedly": {
+        "detected": false,
+        "evidence": ""
+      },
+      "impact_or_vibration": {
+        "detected": false,
+        "evidence": ""
+      },
+      "no_authorisation": {
+        "detected": false,
+        "evidence": ""
+      },
+      "loitering_or_repeated": {
+        "detected": false,
+        "evidence": ""
+      },
+      "unattended_object": {
+        "detected": false,
+        "evidence": ""
+      },
+      "access_blocked": {
+        "detected": false,
+        "evidence": ""
+      },
+      "authorized_activity_confirmed": {
+        "detected": false,
+        "evidence": ""
+      },
+      "unknown_object_present": {
+        "detected": false,
+        "evidence": ""
+      },
+      "person_present": {
+        "detected": true,
+        "evidence": "Person"
+      },
+      "after_hours": {
+        "detected": true,
+        "evidence": "2026-11-17T01:10:00+05:30"
+      }
+    },
+    "dataset_reference_labels": {
+      "event_type": "after_hours_entry",
+      "event_category": "Access",
+      "severity": "High",
+      "status": "Abnormal"
+    },
+    "action_status": "Pending",
+    "approval_status": "Pending",
+    "groq_function_calls": [
+      {
+        "name": "log_security_event",
+        "args": {
+          "incident_id": "INC-0017",
+          "summary": "After-hours entry detected at Warehouse A, Floor 1, Zone B, Aisle 4 (STO-A117). No access attempt, unexpected door opening, or blocked access found. Classified as False Alarm; threat score 20, risk Low. Logged for reference only."
+        }
+      }
+    ],
+    "function_call_validation": "Passed",
+    "function_call_mismatch": false
+  },
+  {
+    "incident_id": "INC-0018",
+    "source_event_id": "18",
+    "storage_unit_id": "STO-A118",
+    "location": "Warehouse A, Floor 1, Zone B, Aisle 4",
+    "location_accuracy": "Not provided by dataset",
+    "camera_event_id": "CEV-0018",
+    "sensor_event_id": "SEV-0018",
+    "classification": null,
+    "threat_score": 50,
+    "risk_level": "Medium",
+    "explanation": "Forced access attempt was detected, but there is not enough verified information to decide. Please verify.",
+    "recommended_action": "Create an incident record and ask the facility manager to verify the situation.",
+    "verification_required": true,
+    "validation_reasons": [],
+    "signal_validation_notes": [],
+    "scope_review_reason": null,
+    "correlation_status": "IDs verified; shared parent timestamp assumption",
+    "correlation_warnings": [
+      "One or both stream-specific timestamps are absent; the parent timestamp is used where missing, so the <=60-second relationship is partly assumed rather than independently measured."
+    ],
+    "signals": {
+      "access_attempt": {
+        "detected": true,
+        "evidence": "A person pushes repeatedly against the unit door."
+      },
+      "door_opened_unexpectedly": {
+        "detected": false,
+        "evidence": ""
+      },
+      "impact_or_vibration": {
+        "detected": false,
+        "evidence": ""
+      },
+      "no_authorisation": {
+        "detected": false,
+        "evidence": ""
+      },
+      "loitering_or_repeated": {
+        "detected": false,
+        "evidence": ""
+      },
+      "unattended_object": {
+        "detected": false,
+        "evidence": ""
+      },
+      "access_blocked": {
+        "detected": false,
+        "evidence": ""
+      },
+      "authorized_activity_confirmed": {
+        "detected": false,
+        "evidence": ""
+      },
+      "unknown_object_present": {
+        "detected": false,
+        "evidence": ""
+      },
+      "person_present": {
+        "detected": true,
+        "evidence": "Person"
+      },
+      "after_hours": {
+        "detected": true,
+        "evidence": "2026-11-18T02:44:00+05:30"
+      }
+    },
+    "dataset_reference_labels": {
+      "event_type": "forced_access_attempt",
+      "event_category": "Security",
+      "severity": "High",
+      "status": "Abnormal"
+    },
+    "action_status": "Pending",
+    "approval_status": "Pending",
+    "groq_function_calls": [
+      {
+        "name": "record_incident",
+        "args": {
+          "classification": "Verification Required",
+          "incident_id": "INC-0018",
+          "risk_level": "Medium",
+          "threat_score": 50
+        }
+      },
+      {
+        "name": "notify_facility_manager",
+        "args": {
+          "incident_id": "INC-0018",
+          "priority": "normal"
+        }
+      }
+    ],
+    "function_call_validation": "Passed",
+    "function_call_mismatch": false
+  },
+  {
+    "incident_id": "INC-0019",
+    "source_event_id": "19",
+    "storage_unit_id": "STO-A119",
+    "location": "Warehouse A, Floor 1, Zone B, Aisle 5",
+    "location_accuracy": "Not provided by dataset",
+    "camera_event_id": "CEV-0019",
+    "sensor_event_id": "SEV-0019",
+    "classification": "False Alarm",
+    "threat_score": 10,
+    "risk_level": "Low",
+    "explanation": "Authorized entry was detected. No access attempt, unexpected door opening or blocked access was found.",
+    "recommended_action": "Log the event for reference. No further action is needed.",
+    "verification_required": false,
+    "validation_reasons": [],
+    "scope_review_reason": null,
+    "correlation_status": "IDs verified; shared parent timestamp assumption",
+    "correlation_warnings": [
+      "One or both stream-specific timestamps are absent; the parent timestamp is used where missing, so the <=60-second relationship is partly assumed rather than independently measured."
+    ],
+    "signals": {
+      "access_attempt": {
+        "detected": false,
+        "evidence": ""
+      },
+      "door_opened_unexpectedly": {
+        "detected": false,
+        "evidence": ""
+      },
+      "impact_or_vibration": {
+        "detected": false,
+        "evidence": ""
+      },
+      "no_authorisation": {
+        "detected": false,
+        "evidence": ""
+      },
+      "loitering_or_repeated": {
+        "detected": false,
+        "evidence": ""
+      },
+      "unattended_object": {
+        "detected": false,
+        "evidence": ""
+      },
+      "access_blocked": {
+        "detected": false,
+        "evidence": ""
+      },
+      "authorized_activity_confirmed": {
+        "detected": true,
+        "evidence": "Authorized entry"
+      },
+      "unknown_object_present": {
+        "detected": false,
+        "evidence": ""
+      },
+      "person_present": {
+        "detected": true,
+        "evidence": "Person"
+      },
+      "after_hours": {
+        "detected": false,
+        "evidence": ""
+      }
+    },
+    "dataset_reference_labels": {
+      "event_type": "authorized_entry",
+      "event_category": "Access",
+      "severity": "Low",
+      "status": "Normal"
+    },
+    "action_status": "Pending",
+    "approval_status": "Pending",
+    "groq_function_calls": [
+      {
+        "name": "log_security_event",
+        "args": {
+          "incident_id": "INC-0019",
+          "summary": "Authorized entry detected at Warehouse A, Floor 1, Zone B, Aisle 5 (STO-A119). No access attempt, unexpected door opening, or blocked access found. Threat score 10, Low risk. No further action needed."
+        }
+      }
+    ],
+    "function_call_validation": "Passed",
+    "function_call_mismatch": false
+  },
+  {
+    "incident_id": "INC-0020",
+    "source_event_id": "20",
+    "storage_unit_id": "STO-A120",
+    "location": "Warehouse A, Floor 1, Zone B, Aisle 5",
+    "location_accuracy": "Not provided by dataset",
+    "camera_event_id": "CEV-0020",
+    "sensor_event_id": "SEV-0020",
+    "classification": "False Alarm",
+    "threat_score": 10,
+    "risk_level": "Low",
+    "explanation": "No activity was detected. No access attempt, unexpected door opening or blocked access was found.",
+    "recommended_action": "Log the event for reference. No further action is needed.",
+    "verification_required": false,
+    "validation_reasons": [],
+    "scope_review_reason": null,
+    "correlation_status": "IDs verified; shared parent timestamp assumption",
+    "correlation_warnings": [
+      "One or both stream-specific timestamps are absent; the parent timestamp is used where missing, so the <=60-second relationship is partly assumed rather than independently measured."
+    ],
+    "signals": {
+      "access_attempt": {
+        "detected": false,
+        "evidence": ""
+      },
+      "door_opened_unexpectedly": {
+        "detected": false,
+        "evidence": ""
+      },
+      "impact_or_vibration": {
+        "detected": false,
+        "evidence": ""
+      },
+      "no_authorisation": {
+        "detected": false,
+        "evidence": ""
+      },
+      "loitering_or_repeated": {
+        "detected": false,
+        "evidence": ""
+      },
+      "unattended_object": {
+        "detected": false,
+        "evidence": ""
+      },
+      "access_blocked": {
+        "detected": false,
+        "evidence": ""
+      },
+      "authorized_activity_confirmed": {
+        "detected": false,
+        "evidence": ""
+      },
+      "unknown_object_present": {
+        "detected": false,
+        "evidence": ""
+      },
+      "person_present": {
+        "detected": false,
+        "evidence": ""
+      },
+      "after_hours": {
+        "detected": true,
+        "evidence": "2026-11-20T20:21:00+05:30"
+      }
+    },
+    "dataset_reference_labels": {
+      "event_type": "no_activity",
+      "event_category": "Surveillance",
+      "severity": "Low",
+      "status": "Normal"
+    },
+    "action_status": "Pending",
+    "approval_status": "Pending",
+    "groq_function_calls": [
+      {
+        "name": "log_security_event",
+        "args": {
+          "incident_id": "INC-0020",
+          "summary": "No activity was detected. No access attempt, unexpected door opening or blocked access was found."
+        }
+      }
+    ],
+    "function_call_validation": "Passed",
+    "function_call_mismatch": false
+  }
+]

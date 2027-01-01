@@ -1,0 +1,202 @@
+[
+  {
+    "access_reader_event_id": "ARE-0001",
+    "incident_id": "INC-0001",
+    "storage_unit_id": "STO-A101",
+    "access_reader_id": "AR-A101",
+    "badge_id": null,
+    "access_attempted": 0,
+    "authorisation_status": "Unknown",
+    "access_timestamp": "2026-11-01T03:35:00+05:30"
+  },
+  {
+    "access_reader_event_id": "ARE-0002",
+    "incident_id": "INC-0002",
+    "storage_unit_id": "STO-A102",
+    "access_reader_id": "AR-A102",
+    "badge_id": null,
+    "access_attempted": 0,
+    "authorisation_status": "Unknown",
+    "access_timestamp": "2026-11-02T11:12:00+05:30"
+  },
+  {
+    "access_reader_event_id": "ARE-0003",
+    "incident_id": "INC-0003",
+    "storage_unit_id": "STO-A103",
+    "access_reader_id": "AR-A103",
+    "badge_id": null,
+    "access_attempted": 0,
+    "authorisation_status": "Unknown",
+    "access_timestamp": "2026-11-03T17:45:00+05:30"
+  },
+  {
+    "access_reader_event_id": "ARE-0004",
+    "incident_id": "INC-0004",
+    "storage_unit_id": "STO-A104",
+    "access_reader_id": "AR-A104",
+    "badge_id": "BADGE-TEST-0004",
+    "access_attempted": 1,
+    "authorisation_status": "Unauthorized",
+    "access_timestamp": "2026-11-04T01:41:00+05:30"
+  },
+  {
+    "access_reader_event_id": "ARE-0005",
+    "incident_id": "INC-0005",
+    "storage_unit_id": "STO-A105",
+    "access_reader_id": "AR-A105",
+    "badge_id": null,
+    "access_attempted": 0,
+    "authorisation_status": "Unknown",
+    "access_timestamp": "2026-11-05T14:44:00+05:30"
+  },
+  {
+    "access_reader_event_id": "ARE-0006",
+    "incident_id": "INC-0006",
+    "storage_unit_id": "STO-A106",
+    "access_reader_id": "AR-A106",
+    "badge_id": null,
+    "access_attempted": null,
+    "authorisation_status": "Unknown",
+    "access_timestamp": "2026-11-06T12:34:00+05:30"
+  },
+  {
+    "access_reader_event_id": "ARE-0007",
+    "incident_id": "INC-0007",
+    "storage_unit_id": "STO-A107",
+    "access_reader_id": "AR-A107",
+    "badge_id": null,
+    "access_attempted": 1,
+    "authorisation_status": "Unknown",
+    "access_timestamp": "2026-11-07T23:26:00+05:30"
+  },
+  {
+    "access_reader_event_id": "ARE-0008",
+    "incident_id": "INC-0008",
+    "storage_unit_id": "STO-A108",
+    "access_reader_id": "AR-A108",
+    "badge_id": null,
+    "access_attempted": 0,
+    "authorisation_status": "Unknown",
+    "access_timestamp": "2026-11-08T11:14:00+05:30"
+  },
+  {
+    "access_reader_event_id": "ARE-0009",
+    "incident_id": "INC-0009",
+    "storage_unit_id": "STO-A109",
+    "access_reader_id": "AR-A109",
+    "badge_id": null,
+    "access_attempted": 0,
+    "authorisation_status": "Unknown",
+    "access_timestamp": "2026-11-09T03:28:00+05:30"
+  },
+  {
+    "access_reader_event_id": "ARE-0010",
+    "incident_id": "INC-0010",
+    "storage_unit_id": "STO-A110",
+    "access_reader_id": "AR-A110",
+    "badge_id": null,
+    "access_attempted": null,
+    "authorisation_status": "Unknown",
+    "access_timestamp": "2026-11-10T02:37:00+05:30"
+  },
+  {
+    "access_reader_event_id": "ARE-0011",
+    "incident_id": "INC-0011",
+    "storage_unit_id": "STO-A111",
+    "access_reader_id": "AR-A111",
+    "badge_id": null,
+    "access_attempted": 0,
+    "authorisation_status": "Unknown",
+    "access_timestamp": "2026-11-11T20:17:00+05:30"
+  },
+  {
+    "access_reader_event_id": "ARE-0012",
+    "incident_id": "INC-0012",
+    "storage_unit_id": "STO-A112",
+    "access_reader_id": "AR-A112",
+    "badge_id": "BADGE-TEST-0012",
+    "access_attempted": 1,
+    "authorisation_status": "Authorized",
+    "access_timestamp": "2026-11-12T09:51:00+05:30"
+  },
+  {
+    "access_reader_event_id": "ARE-0013",
+    "incident_id": "INC-0013",
+    "storage_unit_id": "STO-A113",
+    "access_reader_id": "AR-A113",
+    "badge_id": null,
+    "access_attempted": 0,
+    "authorisation_status": "Unknown",
+    "access_timestamp": "2026-11-13T16:55:00+05:30"
+  },
+  {
+    "access_reader_event_id": "ARE-0014",
+    "incident_id": "INC-0014",
+    "storage_unit_id": "STO-A114",
+    "access_reader_id": "AR-A114",
+    "badge_id": "BADGE-TEST-0014",
+    "access_attempted": 1,
+    "authorisation_status": "Authorized",
+    "access_timestamp": "2026-11-14T15:00:00+05:30"
+  },
+  {
+    "access_reader_event_id": "ARE-0015",
+    "incident_id": "INC-0015",
+    "storage_unit_id": "STO-A115",
+    "access_reader_id": "AR-A115",
+    "badge_id": null,
+    "access_attempted": 0,
+    "authorisation_status": "Unknown",
+    "access_timestamp": "2026-11-15T10:48:00+05:30"
+  },
+  {
+    "access_reader_event_id": "ARE-0016",
+    "incident_id": "INC-0016",
+    "storage_unit_id": "STO-A116",
+    "access_reader_id": "AR-A116",
+    "badge_id": null,
+    "access_attempted": 0,
+    "authorisation_status": "Unknown",
+    "access_timestamp": "2026-11-16T22:51:00+05:30"
+  },
+  {
+    "access_reader_event_id": "ARE-0017",
+    "incident_id": "INC-0017",
+    "storage_unit_id": "STO-A117",
+    "access_reader_id": "AR-A117",
+    "badge_id": null,
+    "access_attempted": 1,
+    "authorisation_status": "Unknown",
+    "access_timestamp": "2026-11-17T22:10:00+05:30"
+  },
+  {
+    "access_reader_event_id": "ARE-0018",
+    "incident_id": "INC-0018",
+    "storage_unit_id": "STO-A118",
+    "access_reader_id": "AR-A118",
+    "badge_id": null,
+    "access_attempted": 0,
+    "authorisation_status": "Unknown",
+    "access_timestamp": "2026-11-18T13:44:00+05:30"
+  },
+  {
+    "access_reader_event_id": "ARE-0019",
+    "incident_id": "INC-0019",
+    "storage_unit_id": "STO-A119",
+    "access_reader_id": "AR-A119",
+    "badge_id": null,
+    "access_attempted": 1,
+    "authorisation_status": "Unknown",
+    "access_timestamp": "2026-11-19T01:27:00+05:30"
+  },
+  {
+    "access_reader_event_id": "ARE-0020",
+    "incident_id": "INC-0020",
+    "storage_unit_id": "STO-A120",
+    "access_reader_id": "AR-A120",
+    "badge_id": null,
+    "access_attempted": 1,
+    "authorisation_status": "Unknown",
+    "access_timestamp": "2026-11-20T02:21:00+05:30"
+  }
+]

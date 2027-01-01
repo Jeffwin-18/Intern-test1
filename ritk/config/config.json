@@ -1,0 +1,302 @@
+{
+  "EVENT_TYPES": {
+    "camera": [
+      "forced_entry_attempt",
+      "loitering_detected",
+      "person_detected",
+      "recording_gap",
+      "routine_scan",
+      "storage_activity",
+      "unexpected_movement"
+    ],
+    "access_reader": [
+      "access_denied",
+      "access_granted"
+    ],
+    "door_sensor": [
+      "door_closed_state",
+      "door_opened"
+    ],
+    "motion_sensor": [
+      "motion_detected",
+      "unexpected_motion"
+    ],
+    "temperature_sensor": [
+      "temperature_threshold_exceeded"
+    ]
+  },
+  "TEMPLATES": {
+    "monitoring": [
+      [
+        0,
+        "camera",
+        "routine_scan",
+        "Main Entrance",
+        "Normal",
+        "Low",
+        "Scheduled scan of unit {unit} shows a closed door and no movement."
+      ]
+    ],
+    "authorized_entry": [
+      [
+        0,
+        "access_reader",
+        "access_granted",
+        "Main Entrance",
+        "Normal",
+        "Low",
+        "Authorized staff badge accepted at unit {unit}."
+      ],
+      [
+        6,
+        "door_sensor",
+        "door_opened",
+        "Main Entrance",
+        "Normal",
+        "Low",
+        "Door of unit {unit} opened after an accepted badge read."
+      ],
+      [
+        10,
+        "camera",
+        "person_detected",
+        "Main Entrance",
+        "Normal",
+        "Low",
+        "One person in staff uniform enters unit {unit}."
+      ]
+    ],
+    "normal_motion": [
+      [
+        0,
+        "motion_sensor",
+        "motion_detected",
+        "Interior",
+        "Normal",
+        "Low",
+        "Motion registered inside unit {unit} during working hours."
+      ],
+      [
+        8,
+        "camera",
+        "storage_activity",
+        "Interior",
+        "Normal",
+        "Low",
+        "Staff stack labelled boxes on a shelf in unit {unit}."
+      ]
+    ],
+    "temperature": [
+      [
+        0,
+        "temperature_sensor",
+        "temperature_threshold_exceeded",
+        "Interior",
+        "Abnormal",
+        "Medium",
+        "Unit {unit} reads 9.4 C, above the 8 C limit."
+      ],
+      [
+        900,
+        "temperature_sensor",
+        "temperature_threshold_exceeded",
+        "Interior",
+        "Abnormal",
+        "High",
+        "Unit {unit} has risen to 11.8 C, still over limit."
+      ]
+    ],
+    "unauthorized_access": [
+      [
+        0,
+        "access_reader",
+        "access_denied",
+        "Restricted Area",
+        "Abnormal",
+        "Medium",
+        "Unregistered badge rejected three times at unit {unit}."
+      ],
+      [
+        20,
+        "camera",
+        "forced_entry_attempt",
+        "Restricted Area",
+        "Abnormal",
+        "High",
+        "A person pushes a tool into the door gap of unit {unit}."
+      ]
+    ],
+    "repeated_door": [
+      [
+        0,
+        "door_sensor",
+        "door_opened",
+        "Loading Area",
+        "Abnormal",
+        "Medium",
+        "Door of unit {unit} opens after hours with no badge read reported."
+      ],
+      [
+        45,
+        "door_sensor",
+        "door_opened",
+        "Loading Area",
+        "Abnormal",
+        "High",
+        "Door of unit {unit} opens again less than a minute later."
+      ],
+      [
+        50,
+        "camera",
+        "person_detected",
+        "Loading Area",
+        "Abnormal",
+        "High",
+        "An unidentified person moves through the doorway of unit {unit}."
+      ]
+    ],
+    "conflicting_evidence": [
+      [
+        0,
+        "camera",
+        "unexpected_movement",
+        "Rear Door",
+        "Suspicious",
+        "Medium",
+        "Low-light footage shows a person-sized shape at unit {unit}."
+      ],
+      [
+        5,
+        "door_sensor",
+        "door_closed_state",
+        "Rear Door",
+        "Suspicious",
+        "Medium",
+        "Door contact of unit {unit} reports closed with no state change."
+      ]
+    ],
+    "recording_gap": [
+      [
+        0,
+        "camera",
+        "recording_gap",
+        "Main Entrance",
+        "Suspicious",
+        "Medium",
+        "Camera at unit {unit} stops recording for an unexplained interval."
+      ],
+      [
+        30,
+        "door_sensor",
+        "door_opened",
+        "Main Entrance",
+        "Suspicious",
+        "Medium",
+        "Door of unit {unit} reports open while no footage is available."
+      ]
+    ],
+    "unexplained_motion": [
+      [
+        0,
+        "motion_sensor",
+        "unexpected_motion",
+        "Restricted Area",
+        "Suspicious",
+        "Medium",
+        "Motion registered in unit {unit} while scheduled to be empty."
+      ]
+    ],
+    "loitering": [
+      [
+        0,
+        "camera",
+        "loitering_detected",
+        "Rear Door",
+        "Suspicious",
+        "Low",
+        "A person waits outside unit {unit} for four minutes, then leaves."
+      ]
+    ]
+  },
+  "PLAN": [
+    [
+      "monitoring",
+      "A101",
+      "2026-12-21T08:00:00+05:30"
+    ],
+    [
+      "authorized_entry",
+      "A102",
+      "2026-12-21T09:15:00+05:30"
+    ],
+    [
+      "normal_motion",
+      "A103",
+      "2026-12-21T11:30:00+05:30"
+    ],
+    [
+      "monitoring",
+      "A104",
+      "2026-12-21T12:00:00+05:30"
+    ],
+    [
+      "temperature",
+      "A110",
+      "2026-12-21T14:05:00+05:30"
+    ],
+    [
+      "repeated_door",
+      "A115",
+      "2026-12-22T01:42:00+05:30"
+    ],
+    [
+      "unauthorized_access",
+      "A120",
+      "2026-12-22T02:10:00+05:30"
+    ],
+    [
+      "conflicting_evidence",
+      "A125",
+      "2026-12-22T03:05:00+05:30"
+    ],
+    [
+      "unexplained_motion",
+      "A130",
+      "2026-12-22T03:30:00+05:30"
+    ],
+    [
+      "loitering",
+      "A135",
+      "2026-12-22T22:50:00+05:30"
+    ],
+    [
+      "recording_gap",
+      "A140",
+      "2026-12-23T00:18:00+05:30"
+    ]
+  ],
+  "VALIDATION_RULES": {
+    "EXPECTED": {
+      "Normal": 7,
+      "Abnormal": 7,
+      "Suspicious": 6
+    },
+    "RISKS": [
+      "Low",
+      "Medium",
+      "High"
+    ],
+    "AREAS": [
+      "Main Entrance",
+      "Interior",
+      "Rear Door",
+      "Loading Area",
+      "Restricted Area"
+    ],
+    "TIMEZONE_OFFSET_MINUTES": 330,
+    "MAX_INCIDENT_SPAN_MINUTES": 30,
+    "MAX_CORRELATION_GAP_SECONDS": 120,
+    "NEAR_REPEAT_SECONDS": 60,
+    "SIMILAR_TEXT": 0.85
+  }
+}
